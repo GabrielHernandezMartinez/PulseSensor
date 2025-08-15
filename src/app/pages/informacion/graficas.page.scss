@@ -1,0 +1,233 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: url('/assets/fondo.png') no-repeat center center fixed;
+  background-size: cover;
+  color: #ffffff;
+  box-sizing: border-box;
+   position: relative;
+  z-index: 0;
+  
+}
+
+/* Navbar fija arriba */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 1rem 2rem;
+  backdrop-filter: blur(4px);
+  border-radius: 0 0 12px 12px;
+}
+.nav-links a:hover,
+.nav-links a.active {
+  color: black;
+  text-shadow: 0 0 6px rgba(228, 207, 207, 0.4);
+}
+
+/* Contenedor principal con fondo general */
+ion-content {
+  --background: transparent;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding-top: 100px;
+}
+
+.info-container {
+
+  padding-top: 60px; // espacio para navbar
+}
+
+  h2 {
+
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+    color: black;
+  }
+
+  h3 {
+    margin-top: 1.2rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+    color: red;
+  }
+  p{
+        color: black;
+
+  }
+
+  ul {
+    list-style: none;
+    padding-left: 0;
+    color: black;
+
+    li {
+      margin-bottom: 0.8rem;
+          color: black;
+
+    }
+  }
+
+
+.materiales-btn {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+/* Enlaces y botones */
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-login,
+.btn-signup {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.btn-login {
+  background-color: white;
+  color: black;
+  border: none;
+}
+
+.btn-signup {
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+}
+
+.btn-login:hover,
+.btn-signup:hover {
+  transform: scale(1.05);
+}
+.btn-personalizado {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #000;
+  background-color: #000;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 255, 198, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px rgba(0, 255, 198, 0.4);
+  }
+
+  &:active {
+    transform: scale(0.98);
+    box-shadow: none;
+  }
+}
+
+/* Footer */
+.footer {
+  width: 100%;
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+  color: #ccc;
+  background-color: rgba(0, 0, 0, 0.85);
+  border-radius: 8px;
+  /* ¡NO pongas margin-top: auto aquí! */
+margin-top: 20px;
+}
+@media (max-width: 768px) {
+  header {
+    padding: 1rem 1.5rem; // reduce el espacio interno
+    min-height: 56px; // altura mínima más pequeña
+  }
+
+  .navbar {
+    gap: 0.6rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+  }
+
+  .auth-buttons button {
+    font-size: 0.9rem;
+    padding: 0.4rem 1rem;
+  }
+
+  .titulo-section {
+    padding: 2rem;
+    margin-bottom: 6rem;
+    max-width: 600px;
+  }
+
+  .titulo {
+    font-size: 2.2rem;
+  }
+
+  .subtitulo {
+    font-size: 1.2rem;
+  }
+
+  .inicio-container {
+    padding: 5rem 1.5rem 2rem;
+  }
+
+  .footer {
+    margin-top: 4rem;
+  }
+}
+
+
+/* Pantallas muy grandes */
+@media (max-width: 1024px) {
+  .titulo-section {
+    padding: 5rem;
+    max-width: 900px;
+  }
+
+  .titulo {
+    font-size: 4rem;
+  }
+
+  .subtitulo {
+    font-size: 1.6rem;
+  }
+
+  .btn-login,
+  .btn-signup {
+    font-size: 1rem;
+  }
+   .footer{
+    margin-top: 7rem;
+  }
+}
